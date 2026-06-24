@@ -1,0 +1,16 @@
+# Packer variables privadas
+*.auto.pkrvars.hcl
+
+# Logs
+*.log
+
+# Node
+node_modules/
+npm-debug.log
+
+# Terraform/Packer temporales
+.packer_cache/
+*.bak
+
+# OS
+.DS_Store
